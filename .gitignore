@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+mobile/app/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+ai/reports/
+ai/transformer_out/
+model_handoff/*.joblib
+model_handoff/model_meta.json
