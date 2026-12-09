@@ -119,6 +119,4 @@ Nearby discovery and background behavior vary across Android versions and device
 | `docs/` | Architecture notes and manual test plan |
 | `model_handoff/` | Handoff instructions; generated model files are not tracked |
 
-## Contributing
 
-This is a split team project. Team 1 maintains `mobile/` and `ai/`; coordinate before changing shared documentation. Work on a branch and open a pull request rather than overwriting another team's work.
